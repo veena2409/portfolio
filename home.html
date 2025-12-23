@@ -1,0 +1,1504 @@
+<!-- HERO -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Veena | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      color: #ffffff;
+      min-height: 100vh;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      z-index: 1000;
+    }
+
+    nav {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 12px 25px;
+      border-radius: 30px;
+      display: flex;
+      gap: 30px;
+      font-size: 16px;
+      font-weight: 500;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ffffff;
+      opacity: 0.8;
+      transition: 0.3s;
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+
+    nav a.active {
+      opacity: 1;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 120px 10% 40px 10%;
+      min-height: 100vh;
+      scroll-margin-top: 80px;
+    }
+
+    .left {
+      max-width: 500px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #eee;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-bottom: 15px;
+    }
+
+    .left h1 {
+      font-size: 44px;
+      margin-bottom: 10px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .left p {
+      font-size: 16px;
+      opacity: 0.9;
+      line-height: 1.6;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .highlights {
+      margin-bottom: 15px;
+    }
+
+    .highlights h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    .highlight-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .highlight-list li {
+      font-size: 13px;
+      margin-bottom: 5px;
+      padding-left: 18px;
+      position: relative;
+      opacity: 0.8;
+      line-height: 1.3;
+    }
+
+    .highlight-list li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #4CAF50;
+      font-weight: bold;
+    }
+
+    .status {
+      font-size: 14px;
+      margin-bottom: 15px;
+      background: #e8f5e8;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border-left: 3px solid #4CAF50;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 25px;
+      align-items: center;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #fff;
+      box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+    }
+
+    .btn.primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+    }
+
+    .socials {
+      display: flex;
+      gap: 10px;
+    }
+
+    .socials i {
+      margin-right: 0;
+      font-size: 20px;
+      cursor: pointer;
+      opacity: 0.8;
+      transition: all 0.3s;
+      color: #ffffff;
+      padding: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .socials i:hover {
+      opacity: 1;
+      transform: translateY(-3px);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* RIGHT IMAGE */
+    .right img {
+      width: 350px;
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      border: 3px solid rgba(255, 255, 255, 0.2);
+      margin-top: -55px;
+    }
+
+    /* SKILLS SECTION */
+    .skills {
+      padding: 80px 10%;
+      min-height: 100vh;
+      scroll-margin-top: 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .skills-wrapper {
+      background: rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(20px);
+      border-radius: 20px;
+      padding: 40px 45px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .skills-title {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-align: left;
+      letter-spacing: 2px;
+      color: #ffffff;
+    }
+
+    .skills-section-title {
+  font-size: 36px;
+  font-weight: 600;
+  margin: 70px 0 35px 0; /* ⬅ moved heading down */
+  letter-spacing: 1.5px;
+  color: #ffffff;
+  text-align: left;
+}
+
+
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 35px 30px;
+      margin-bottom: 0;
+    }
+
+    .skill-card {
+      background: transparent;
+      padding: 0;
+      border-radius: 0;
+      text-align: center;
+      transition: all 0.3s ease;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .skill-card i {
+      font-size: 42px;
+      transition: all 0.3s ease;
+    }
+
+    .skill-card:hover i {
+      transform: scale(1.1);
+    }
+
+    .skill-name {
+      font-size: 14px;
+      font-weight: 500;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    /* PROJECTS SECTION */
+    .projects {
+      padding: 80px 10%;
+      min-height: 100vh;
+      scroll-margin-top: 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .projects-wrapper {
+      max-width: 1100px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .projects-title {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 50px;
+      text-align: left;
+      letter-spacing: 2px;
+      color: #ffffff;
+    }
+
+    .project-card {
+      background: rgba(100, 120, 200, 0.4);
+      backdrop-filter: blur(20px);
+      border-radius: 20px;
+      padding: 40px 45px;
+      margin-bottom: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    }
+
+    .project-title {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 25px;
+      color: #ffffff;
+    }
+
+    .project-description {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 30px;
+    }
+
+    .project-description li {
+      font-size: 15px;
+      line-height: 1.8;
+      margin-bottom: 15px;
+      padding-left: 20px;
+      position: relative;
+      color: #ffffff;
+    }
+
+    .project-description li:before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .project-description strong {
+      font-weight: 600;
+    }
+
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 25px;
+    }
+
+    .tech-tag {
+      background: rgba(0, 20, 60, 0.6);
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 14px;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .project-buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .project-btn {
+      background: rgba(100, 120, 255, 0.5);
+      color: #ffffff;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.3s;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      cursor: pointer;
+    }
+
+    .project-btn:hover {
+      background: rgba(100, 120, 255, 0.7);
+      transform: translateY(-2px);
+    }
+
+    .show-more-btn {
+      background: rgba(100, 120, 200, 0.5);
+      color: #ffffff;
+      padding: 12px 35px;
+      border-radius: 30px;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      cursor: pointer;
+      margin: 30px auto;
+      display: block;
+      transition: all 0.3s;
+    }
+
+    .show-more-btn:hover {
+      background: rgba(100, 120, 200, 0.7);
+      transform: translateY(-2px);
+    }
+
+    .hidden-projects {
+      display: none;
+    }
+
+    .hidden-projects.show {
+      display: block;
+    }
+
+    .project-note {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.8);
+      font-style: italic;
+      margin-top: 15px;
+    }
+
+    /* SCREENSHOT MODAL */
+    .screenshot-modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.95);
+      overflow: hidden;
+    }
+
+    .screenshot-modal.active {
+      display: block;
+    }
+
+    .modal-content {
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 100px;
+    }
+
+    .close-modal {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      color: #fff;
+      font-size: 45px;
+      font-weight: bold;
+      cursor: pointer;
+      z-index: 1001;
+      transition: color 0.3s;
+    }
+
+    .close-modal:hover {
+      color: #bbb;
+    }
+
+    .modal-title {
+      color: #fff;
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .screenshot-container {
+      position: relative;
+      width: 100%;
+      max-width: 1200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .screenshot-slide {
+      display: none;
+      max-width: 100%;
+      max-height: 70vh;
+      border-radius: 10px;
+      box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .screenshot-slide.active {
+      display: block;
+      animation: fadeIn 0.3s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .nav-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      font-size: 24px;
+      padding: 12px 16px;
+      cursor: pointer;
+      border-radius: 50%;
+      transition: all 0.3s;
+      user-select: none;
+      z-index: 10;
+    }
+
+    .nav-arrow:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .nav-arrow.prev {
+      left: -80px;
+    }
+
+    .nav-arrow.next {
+      right: -80px;
+    }
+
+    .screenshot-counter {
+      color: #fff;
+      font-size: 18px;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      padding: 80px 10%;
+      min-height: 100vh;
+      scroll-margin-top: 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .about-container {
+      background: rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(20px);
+      border-radius: 20px;
+      padding: 40px 45px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .about-title {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-align: left;
+      letter-spacing: 2px;
+      color: #ffffff;
+    }
+
+    .about-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 50px;
+    }
+
+    .about-left {
+      flex: 0 0 240px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .profile-image {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center center;
+      border: 3px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .about-right {
+      flex: 1;
+    }
+
+    .role-section {
+      margin-bottom: 30px;
+    }
+
+    .role-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .role-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 12px;
+    }
+
+    .role-icon {
+      width: 42px;
+      height: 42px;
+      background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .role-title {
+      font-size: 22px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .role-description {
+      font-size: 15px;
+      line-height: 1.6;
+      opacity: 0.9;
+      color: #ffffff;
+      margin-left: 57px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1200px) {
+      .skills-wrapper,
+      .projects-wrapper,
+      .about-container {
+        max-width: 95%;
+      }
+      
+      .hero {
+        padding: 40px 5%;
+      }
+      
+      .skills {
+        padding: 60px 5%;
+      }
+      
+      .projects {
+        padding: 60px 5%;
+      }
+      
+      .about {
+        padding: 60px 5%;
+      }
+    }
+
+    @media (max-width: 900px) {
+      /* Navigation */
+      nav {
+        gap: 15px;
+        padding: 10px 15px;
+        font-size: 14px;
+      }
+      
+      nav a {
+        padding: 6px 12px;
+      }
+
+      /* Hero Section */
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 5% 30px 5%;
+        min-height: auto;
+      }
+      
+      .left {
+        max-width: 100%;
+      }
+      
+      .left h1 {
+        font-size: 32px;
+      }
+      
+      .left p {
+        font-size: 14px;
+      }
+      
+      .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      
+      .btn {
+        font-size: 14px;
+        padding: 12px 24px;
+      }
+
+      .right {
+        margin-top: 30px;
+      }
+      
+      .right img {
+        width: 280px;
+        margin-top: 0;
+      }
+
+      /* Skills Section */
+      .skills {
+        padding: 50px 5%;
+        min-height: auto;
+      }
+      
+      .skills-wrapper {
+        padding: 30px 25px;
+      }
+      
+      .skills-title {
+        font-size: 28px;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      
+      .skills-section-title {
+        font-size: 24px;
+        margin: 40px 0 25px 0;
+        text-align: center;
+      }
+      
+      .skills-grid {
+        gap: 25px 20px;
+        justify-content: center;
+      }
+      
+      .skill-card i {
+        font-size: 36px;
+      }
+      
+      .skill-name {
+        font-size: 13px;
+      }
+
+      /* Projects Section */
+      .projects {
+        padding: 50px 5%;
+        min-height: auto;
+      }
+      
+      .projects-title {
+        font-size: 28px;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      
+      .project-card {
+        padding: 25px 20px;
+        margin-bottom: 20px;
+      }
+      
+      .project-title {
+        font-size: 22px;
+        margin-bottom: 20px;
+      }
+      
+      .project-description li {
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+      
+      .tech-stack {
+        gap: 8px;
+      }
+      
+      .tech-tag {
+        font-size: 12px;
+        padding: 6px 12px;
+      }
+      
+      .project-buttons {
+        flex-direction: column;
+        gap: 10px;
+      }
+      
+      .project-btn {
+        width: 100%;
+        text-align: center;
+      }
+
+      /* About Section */
+      .about {
+        padding: 50px 5%;
+        min-height: auto;
+      }
+      
+      .about-container {
+        padding: 30px 25px;
+        margin: 20px;
+        max-width: 95%;
+      }
+
+      .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        align-items: center;
+      }
+
+      .about-left {
+        flex: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+      }
+
+      .profile-image {
+        width: 180px;
+        height: 180px;
+        margin-top: 0;
+      }
+
+      .role-description {
+        margin-left: 0;
+        margin-top: 8px;
+        font-size: 14px;
+      }
+
+      .about-title {
+        font-size: 28px;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .role-title {
+        font-size: 18px;
+      }
+
+      .role-section {
+        margin-bottom: 20px;
+      }
+      
+      .role-header {
+        justify-content: center;
+      }
+      
+      .role-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+      }
+      
+      /* Screenshot Modal */
+      .modal-content {
+        padding: 80px 20px;
+      }
+      
+      .modal-title {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+      
+      .nav-arrow {
+        font-size: 20px;
+        padding: 10px 14px;
+      }
+      
+      .nav-arrow.prev {
+        left: 10px;
+      }
+      
+      .nav-arrow.next {
+        right: 10px;
+      }
+      
+      .close-modal {
+        font-size: 35px;
+        right: 20px;
+      }
+      
+      .screenshot-slide {
+        max-height: 50vh;
+      }
+      
+      /* Contact Section */
+      .contact-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 50px 5%;
+      }
+      
+      .contact-title {
+        font-size: 48px;
+      }
+      
+      .contact-subtitle {
+        font-size: 20px;
+      }
+      
+      .contact-phone {
+        font-size: 32px;
+      }
+      
+      .contact-right {
+        align-items: center;
+        width: 100%;
+      }
+      
+      .contact-item {
+        font-size: 18px;
+        justify-content: center;
+        text-align: center;
+      }
+      
+      .contact-icon {
+        font-size: 32px;
+      }
+    }
+    
+    @media (max-width: 600px) {
+      /* Navigation */
+      nav {
+        gap: 8px;
+        padding: 8px 12px;
+        font-size: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      
+      nav a {
+        padding: 5px 10px;
+      }
+      
+      /* Hero */
+      .hero {
+        padding: 120px 5% 30px 5%;
+      }
+      
+      .left h1 {
+        font-size: 26px;
+      }
+      
+      .left p {
+        font-size: 13px;
+      }
+      
+      .btn {
+        font-size: 13px;
+        padding: 10px 20px;
+      }
+      
+      .right img {
+        width: 220px;
+      }
+      
+      /* Skills */
+      .skills-title {
+        font-size: 24px;
+      }
+      
+      .skills-section-title {
+        font-size: 20px;
+        margin: 30px 0 20px 0;
+      }
+      
+      .skills-wrapper {
+        padding: 20px 15px;
+      }
+      
+      .skills-grid {
+        gap: 20px 15px;
+      }
+      
+      .skill-card i {
+        font-size: 32px;
+      }
+      
+      .skill-name {
+        font-size: 12px;
+      }
+      
+      /* Projects */
+      .projects-title {
+        font-size: 24px;
+      }
+      
+      .project-card {
+        padding: 20px 15px;
+      }
+      
+      .project-title {
+        font-size: 20px;
+      }
+      
+      .project-description li {
+        font-size: 13px;
+      }
+      
+      .tech-tag {
+        font-size: 11px;
+        padding: 5px 10px;
+      }
+      
+      .show-more-btn {
+        font-size: 14px;
+        padding: 10px 25px;
+      }
+      
+      /* About */
+      .about-title {
+        font-size: 24px;
+      }
+      
+      .about-container {
+        padding: 20px 15px;
+      }
+      
+      .profile-image {
+        width: 150px;
+        height: 150px;
+      }
+      
+      .role-title {
+        font-size: 16px;
+      }
+      
+      .role-description {
+        font-size: 13px;
+      }
+      
+      .role-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+      }
+      
+      /* Modal */
+      .modal-content {
+        padding: 60px 10px;
+      }
+      
+      .modal-title {
+        font-size: 16px;
+        padding: 0 10px;
+      }
+      
+      .nav-arrow {
+        font-size: 18px;
+        padding: 8px 12px;
+      }
+      
+      .close-modal {
+        font-size: 30px;
+        right: 15px;
+        top: 15px;
+      }
+      
+      .screenshot-counter {
+        font-size: 14px;
+      }
+      
+      /* Contact Section */
+      .contact-section {
+        padding: 40px 5%;
+        gap: 30px;
+      }
+      
+      .contact-title {
+        font-size: 36px;
+      }
+      
+      .contact-subtitle {
+        font-size: 16px;
+      }
+      
+      .contact-phone {
+        font-size: 24px;
+      }
+      
+      .contact-item {
+        font-size: 14px;
+        gap: 15px;
+        flex-direction: column;
+      }
+      
+      .contact-icon {
+        font-size: 28px;
+      }
+      
+      .contact-text {
+        font-size: 14px;
+        word-break: break-all;
+      }
+    }
+    
+    @media (max-width: 400px) {
+      /* Extra small devices */
+      nav {
+        font-size: 11px;
+        gap: 5px;
+        padding: 6px 8px;
+      }
+      
+      nav a {
+        padding: 4px 8px;
+      }
+      
+      .left h1 {
+        font-size: 22px;
+      }
+      
+      .btn {
+        font-size: 12px;
+        padding: 8px 16px;
+      }
+      
+      .right img {
+        width: 180px;
+      }
+      
+      .skills-title,
+      .projects-title,
+      .about-title {
+        font-size: 20px;
+      }
+      
+      .skills-section-title {
+        font-size: 18px;
+      }
+      
+      .project-title {
+        font-size: 18px;
+      }
+      
+      .project-description li {
+        font-size: 12px;
+      }
+      
+      .role-title {
+        font-size: 15px;
+      }
+      
+      .profile-image {
+        width: 120px;
+        height: 120px;
+      }
+      
+      /* Contact Section */
+      .contact-title {
+        font-size: 28px;
+      }
+      
+      .contact-subtitle {
+        font-size: 14px;
+      }
+      
+      .contact-phone {
+        font-size: 20px;
+      }
+      
+      .contact-item {
+        font-size: 12px;
+        gap: 12px;
+      }
+      
+      .contact-icon {
+        font-size: 24px;
+      }
+    }
+   
+    /* CONTACT SECTION */
+    .contact-section {
+      background: linear-gradient(135deg, #0a1929 0%, #1a2942 100%);
+      padding: 80px 10%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 80px;
+      scroll-margin-top: 80px;
+    }
+
+    .contact-left {
+      flex: 1;
+    }
+
+    .contact-title {
+      font-size: 72px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .contact-subtitle {
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 40px;
+      color: #ffffff;
+      opacity: 0.9;
+    }
+
+    .contact-phone {
+      font-size: 42px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .contact-right {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 28px;
+      color: #ffffff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .contact-item:hover {
+      opacity: 0.8;
+      transform: translateX(5px);
+    }
+
+    .contact-icon {
+      font-size: 42px;
+      width: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-text {
+      color: #ffffff;
+      font-weight: 400;
+    }
+
+    @media (max-width: 900px) {
+      .contact-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 60px 5%;
+      }
+
+      .contact-title {
+        font-size: 48px;
+      }
+
+      .contact-subtitle {
+        font-size: 20px;
+      }
+
+      .contact-phone {
+        font-size: 32px;
+      }
+
+      .contact-right {
+        align-items: center;
+      }
+
+      .contact-item {
+        font-size: 20px;
+      }
+
+      .contact-icon {
+        font-size: 32px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+   <nav>
+  <a href="#home" class="active">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+</header>
+<section id="home" class="hero">
+  <div class="left">
+    <h1>Hi, I'm Veena</h1>
+
+    <p>
+      I'm an Artificial Intelligence and Data Science student with strong interest in Machine Learning, Data Science, and problem-solving using real-world datasets.
+    </p>
+    
+    <p>
+      I have hands-on experience in Python, Machine Learning concepts, and data-driven application development, with a focus on building efficient and scalable solutions.
+    </p>
+    
+    <p>
+      I completed a C Programming internship at CODTECH IT Solutions, gaining practical experience in coding, debugging, and algorithmic thinking.
+    </p>
+    
+    <p>
+      My academic and project work includes motion artifact detection in MRI images, EfficientNet-based deep learning models, and data management systems.
+    </p>
+    
+    <p>
+      I'm looking for opportunities to grow as a Machine Learning Engineer or Data Scientist and contribute to impactful, technology-driven projects.
+    </p>
+
+    <div class="buttons">
+      <a href="https://drive.google.com/file/d/1pXKcDC0UYq3r7a-eY9GWy55Kx4i2Evy9/view?usp=drive_link" target="_blank" class="btn primary">
+        <i class="fas fa-download"></i>
+        View Resume
+      </a>
+    </div>
+  </div>
+
+  <div class="right">
+    <img src="veena.png" alt="Veena B">
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about">
+  <div class="about-container">
+    <h1 class="about-title">ABOUT</h1>
+    
+    <div class="about-content">
+      <div class="about-left">
+        <img src="veena1.png" alt="Veena B" class="profile-image">
+      </div>
+
+      <div class="about-right">
+
+        <div class="role-section">
+          <div class="role-header">
+            <div class="role-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h2 class="role-title">Machine Learning Enthusiast</h2>
+          </div>
+          <p class="role-description">
+            I work with machine learning algorithms and deep learning models to analyze data and solve real-world problems.
+          </p>
+        </div>
+
+        <div class="role-section">
+          <div class="role-header">
+            <div class="role-icon">
+              <i class="fas fa-database"></i>
+            </div>
+            <h2 class="role-title">Data Science Student</h2>
+          </div>
+          <p class="role-description">
+            I explore data preprocessing, visualization, and model evaluation techniques to extract meaningful insights from datasets.
+          </p>
+        </div>
+
+        <div class="role-section">
+          <div class="role-header">
+            <div class="role-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <h2 class="role-title">Cloud & Programming Basics</h2>
+          </div>
+          <p class="role-description">
+            I have foundational knowledge of cloud platforms and programming concepts, supporting efficient development workflows.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="skills">
+  <div class="skills-wrapper">
+    <h1 class="skills-title">SKILLS</h1>
+    
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fab fa-python"></i><div class="skill-name">Python</div></div>
+      <div class="skill-card"><i class="fas fa-code"></i><div class="skill-name">C Programming</div></div>
+      <div class="skill-card"><i class="fas fa-robot"></i><div class="skill-name">Machine Learning</div></div>
+      <div class="skill-card"><i class="fas fa-network-wired"></i><div class="skill-name">Deep Learning</div></div>
+      <div class="skill-card"><i class="fas fa-chart-line"></i><div class="skill-name">Data Analysis</div></div>
+      <div class="skill-card"><i class="fas fa-database"></i><div class="skill-name">SQL Basics</div></div>
+      <div class="skill-card"><i class="fas fa-image"></i><div class="skill-name">Computer Vision</div></div>
+      <div class="skill-card"><i class="fas fa-code-branch"></i><div class="skill-name">DSA Basics</div></div>
+    </div>
+
+    <h2 class="skills-section-title">TOOLS</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fas fa-code"></i><div class="skill-name">VS Code</div></div>
+      <div class="skill-card"><i class="fab fa-git-alt"></i><div class="skill-name">Git</div></div>
+      <div class="skill-card"><i class="fab fa-aws"></i><div class="skill-name">AWS Basics</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="projects">
+  <div class="projects-wrapper">
+    <h1 class="projects-title">PROJECTS</h1>
+
+    <div class="project-card">
+      <h2 class="project-title">Motion Artifact Detection in MRI Images</h2>
+      <ul class="project-description">
+        <li>Developed a system to detect motion artifacts in MRI brain images using deep learning techniques.</li>
+        <li>Applied EfficientNet architecture for improved feature extraction and classification.</li>
+        <li>Focused on improving diagnostic image quality for medical applications.</li>
+      </ul>
+      <div class="tech-stack">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">Deep Learning</span>
+        <span class="tech-tag">EfficientNet</span>
+        <span class="tech-tag">Computer Vision</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <h2 class="project-title">Smart Waste Management Platform</h2>
+      <ul class="project-description">
+        <li>Designed a platform for waste collection, monitoring, and recycling management.</li>
+        <li>Used data analysis techniques to optimize waste processing workflows.</li>
+        <li>Focused on sustainability and efficient resource utilization.</li>
+      </ul>
+      <div class="tech-stack">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">Data Analysis</span>
+        <span class="tech-tag">Visualization</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <h2 class="project-title">Student Record Management System</h2>
+      <ul class="project-description">
+        <li>Built a Python-based application for managing student records efficiently.</li>
+        <li>Implemented file handling and structured data storage.</li>
+        <li>Ensured scalability and ease of access.</li>
+      </ul>
+      <div class="tech-stack">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">File Handling</span>
+        <span class="tech-tag">Data Structures</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+  <div class="contact-left">
+    <h1 class="contact-title">Contact</h1>
+  </div>
+  <div class="contact-right">
+    <a href="tel:+918939166816" class="contact-item">
+      <i class="fas fa-phone contact-icon"></i>
+      <span class="contact-text">8939166816</span>
+    </a>
+    <a href="mailto:veenab@email.com" class="contact-item">
+      <i class="fas fa-envelope contact-icon"></i>
+      <span class="contact-text">veenamyself24@email.com</span>
+    </a>
+    <a href="https://www.linkedin.com/in/24-09-veena/" target="_blank" class="contact-item">
+      <i class="fab fa-linkedin contact-icon"></i>
+      <span class="contact-text">LinkedIn</span>
+    </a>
+    <a href="https://github.com/veena2409" target="_blank" class="contact-item">
+      <i class="fab fa-github contact-icon"></i>
+      <span class="contact-text">GitHub</span>
+    </a>
+  </div>
+</section>
